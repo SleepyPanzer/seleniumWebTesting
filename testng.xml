@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AutomationExerciseTestSuite" verbose="1" parallel="false">
+
+    <!-- Define parameters if needed -->
+    <parameter name="browser" value="chrome"/>
+
+    <listeners>
+        <listener class-name="listeners.AllureFailureListener"/>
+    </listeners>
+
+    <test name="ProductTests">
+        <classes>
+            <!-- Add your test classes here -->
+            <class name="tests.ProductReviewTest"/>
+            <class name="tests.TestCasesNavigationTest"/>
+            <class name="tests.ViewProductsFromCategoryTest"/>
+            <class name="tests.CartTest"/>
+            <class name="tests.ViewProductsFromCategoryTest"/>
+        </classes>
+    </test>
+
+</suite>

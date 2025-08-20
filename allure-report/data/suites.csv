@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","5335","Submit a product review successfully","AutomationExerciseTestSuite","Wed Aug 20 16:09:42 PKT 2025","broken","Wed Aug 20 16:09:48 PKT 2025","tests.ProductReviewTest","ProductTests","tests.ProductReviewTest","submitProductReviewTest"
+"","3246","Verify user can navigate to Test Cases page from Home page","AutomationExerciseTestSuite","Wed Aug 20 16:09:53 PKT 2025","passed","Wed Aug 20 16:09:56 PKT 2025","tests.TestCasesNavigationTest","ProductTests","tests.TestCasesNavigationTest","verifyNavigationToTestCases"
+"","3898","Viewing Products From The Categories","AutomationExerciseTestSuite","Wed Aug 20 16:10:01 PKT 2025","passed","Wed Aug 20 16:10:05 PKT 2025","tests.ViewProductsFromCategoryTest","ProductTests","tests.ViewProductsFromCategoryTest","testViewingProductsFromCategories"
+"","32004","Verify adding and removing products from cart","AutomationExerciseTestSuite","Wed Aug 20 16:10:10 PKT 2025","passed","Wed Aug 20 16:10:42 PKT 2025","tests.CartTest","ProductTests","tests.CartTest","verifyAddRemoveProductsFromCart"

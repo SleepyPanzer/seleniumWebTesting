@@ -1,0 +1,5 @@
+"BROKEN","EPIC","FAILED","FEATURE","PASSED","SKIPPED","STORY","UNKNOWN"
+"1","E-commerce Application","0","Product Review Functionality","0","0","User submits a product review","0"
+"0","E-commerce Application","0","Navigation","1","0","User clicks on 'Test Cases' and navigates successfully","0"
+"0","E-commerce Application","0","Categories","1","0","User navigates to a category and views products","0"
+"0","E-commerce Application","0","Cart Functionality","1","0","Add product to cart and then remove it","0"
