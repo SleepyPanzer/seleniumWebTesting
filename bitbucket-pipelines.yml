@@ -1,0 +1,14 @@
+image: maven:3.9.5-eclipse-temurin-17
+
+pipelines:
+  default:
+    - step:
+        name: 'Build and Run Selenium Tests'
+        caches:
+          - maven
+        script:
+          - apt-get update
+          - apt-get install -y wget unzip xvfb libxi6 libgconf-2-4
+          - wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+          - dpkg -i google-chrome-stable_current_amd64.deb || apt-get -f install -y
+          - mvn clean test
