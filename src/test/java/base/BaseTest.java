@@ -18,6 +18,11 @@ public class BaseTest {
     public void setUp() {
         ChromeOptions options = new ChromeOptions();
         options.addArguments("--start-maximized");
+        options.addArguments("--headless");           // <-- Run Chrome in headless mode
+        options.addArguments("--disable-gpu");        // <-- Disable GPU for CI
+        options.addArguments("--no-sandbox");         // <-- Required in many CI environments
+        options.addArguments("--disable-dev-shm-usage"); // <-- Prevent resource issues in CI
+
         driver = new ChromeDriver(options);
 
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
