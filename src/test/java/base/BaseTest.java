@@ -17,14 +17,14 @@ public class BaseTest {
     @Step("Set up Chrome driver and navigate to homepage")
     public void setUp() {
         ChromeOptions options = new ChromeOptions();
-        options.addArguments("--start-maximized");
-        options.addArguments("--headless");           // <-- Run Chrome in headless mode
-        options.addArguments("--disable-gpu");        // <-- Disable GPU for CI
-        options.addArguments("--no-sandbox");         // <-- Required in many CI environments
-        options.addArguments("--disable-dev-shm-usage"); // <-- Prevent resource issues in CI
+        options.addArguments("--headless");                     // Headless mode
+        options.addArguments("--disable-gpu");                  // Disable GPU
+        options.addArguments("--no-sandbox");                   // Required in Docker/CI
+        options.addArguments("--disable-dev-shm-usage");        // Avoid /dev/shm crash
+        options.addArguments("--window-size=1920,1080");        // Set window size
+        options.addArguments("--user-data-dir=/tmp/chrome-user-data-" + System.currentTimeMillis()); // Unique profile
 
         driver = new ChromeDriver(options);
-
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
         driver.get(BASE_URL);
     }
